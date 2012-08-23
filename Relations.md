@@ -25,10 +25,14 @@ Problems/Limitations:
 Outline:
 
 1. Relationships we want to express:
-- Repository to materials/finding aid
-- Creator(s) to materials/finding aid
-- Finding aid to finding aid
-- Subjects (topics, genres, names) to materials/finding aid
+
+Repository to materials/finding aid
+
+Creator(s) to materials/finding aid
+
+Finding aid to finding aid
+
+Subjects (topics, genres, names) to materials/finding aid
 
 2. What we need to do that requires those relationships to be expressed in a machine-readable way.
 3. How it can or can’t be done in EAD.
