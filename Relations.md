@@ -23,13 +23,12 @@ Problems/Limitations:
 * Even examples (such as <bibref>) in Tag Library show different kinds of data in the bibref
 
 Outline:
-* Here are relationships we want to express:
-Repository to materials/finding aid
-Creator(s) to materials/finding aid
-Finding aid to finding aid
-Subjects (topics, genres, names) to materials/finding aid
+Relationships we want to express:
+* Repository to materials/finding aid
+* Creator(s) to materials/finding aid
+* Finding aid to finding aid
+* Subjects (topics, genres, names) to materials/finding aid
 
-
-* Here’s what we need to do that requires those relationships to be expressed in a machine-readable way.
-* Here’s how it can or can’t be done in EAD.
-* Here’s how it could be done in EAD, without impinging on people’s ability to create narrative finding aids. 
+* What we need to do that requires those relationships to be expressed in a machine-readable way.
+* How it can or can’t be done in EAD.
+* How it could be done in EAD, without impinging on people’s ability to create narrative finding aids. 
