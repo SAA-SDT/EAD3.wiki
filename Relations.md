@@ -24,10 +24,10 @@ Problems/Limitations:
 
 Outline:
 * Here are relationships we want to express:
-* * Repository to materials/finding aid
-* * Creator(s) to materials/finding aid
-* * Finding aid to finding aid
-* * Subjects (topics, genres, names) to materials/finding aid
+Repository to materials/finding aid
+Creator(s) to materials/finding aid
+Finding aid to finding aid
+Subjects (topics, genres, names) to materials/finding aid
 
 
 * Here’s what we need to do that requires those relationships to be expressed in a machine-readable way.
